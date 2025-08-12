@@ -17,5 +17,5 @@ This project implements a **hybrid tokenizer** that:
 ## Installation
 
 ```bash
-npm install wordlist-english random
+npm install wordlist-english random readline
 ```
